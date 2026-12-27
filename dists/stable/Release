@@ -1,0 +1,26 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 21:16:10 +0000
+Origin: nhs-rust
+Suite: stable
+MD5Sum:
+ e3b3ff0ef57d5e5f10216428492cff5d              805 main/binary-amd64/Packages
+ b1c539fcff143a51189e6bb121b01909              563 main/binary-amd64/Packages.gz
+ 2ddaa2499e7036df049c7d5b2c9ac04b              805 main/binary-arm64/Packages
+ c1fc8bba6a9e8c49ae52351af866887b              565 main/binary-arm64/Packages.gz
+SHA1:
+ c18f43f680fc95781bdfeddc00dc0eec451de3f1              805 main/binary-amd64/Packages
+ c9b44ca50f2dc95ca0ecf54b15b28438469eef81              563 main/binary-amd64/Packages.gz
+ f001f540a5791f78d61c65de1c1b18fad94c38a1              805 main/binary-arm64/Packages
+ 6723add73acbf2fe2d11dd5c8b4d5706107ea30c              565 main/binary-arm64/Packages.gz
+SHA256:
+ 4e2d5637a761f2346bfba1af3bc02bd8d6daff853620815be44eb79b3dc5e549              805 main/binary-amd64/Packages
+ b7dcbb0a9d9aecf9ba9953f28240d6c13f969b53c7883f0330fa5a6686c8ff08              563 main/binary-amd64/Packages.gz
+ 968f1849a471a8c924464dada55789ca2371b593042a5dcde28bc3b5c0b7d03f              805 main/binary-arm64/Packages
+ f8387745d1a6443cb096a96d95ffdb527ca01981cf7d8d0612a81b22650dce96              565 main/binary-arm64/Packages.gz
+SHA512:
+ 939d3107d2d91aa134f00f474e10179347a8d119c23efecc41f148d6c8464f61d3e550de8bc6ad79ca1a20e24913027db3cc1301edec8710f716826ba7ac2950              805 main/binary-amd64/Packages
+ e6864e5bc3cf507a8b196f699b36e51a95900c792428163e66977e76a651f910b05411429ed52f6a99895aa5f54c2cc2275b972b555ab318e23450c634c6bf95              563 main/binary-amd64/Packages.gz
+ e3f7d30db9be32c89ed94b0fd2589c4037df8bbf54f8ce072302a8ed30c372ea2abb6176d38c6b471557da89d2502d501420aa3095bbd29e449efcf082922963              805 main/binary-arm64/Packages
+ eb077c6b1e60aa2a4973bbc260d08d09a70b443c7ccb28b7b103fde7556387c0ad54c30f87a14c927141e318848c0ec6666288a7ca0b747438d2ddf33cb5ae82              565 main/binary-arm64/Packages.gz

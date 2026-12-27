@@ -1,0 +1,19 @@
+Package: nhs
+Architecture: arm64
+Version: 0.2.4-1
+Priority: optional
+Section: utils
+Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
+Installed-Size: 1884
+Filename: pool/main/nhs_0.2.4-1_arm64.deb
+Size: 633528
+MD5sum: fd61256fd3f610f956e34d2f1d487deb
+SHA1: 791de0765239b2cbed92269914973d743f203122
+SHA256: 1379bc39779e64732fa51f21b6a242dfb1cf01a6704d458bbb38af991ba52e7a
+SHA512: 42aaff1240deaa75bdf8723d0e0f0d02c71c1ece24fc65073a7618ca92fc85c3cf4808da5bc768898c0328499aadeba432a86ecbaaad83e34eff2c5872486fb1
+Homepage: https://nhs-rust.github.io/
+Description: command-line interface for NHS England data
+ The nhs command. "nhs ods" looks up NHS organisation codes in ODS CSV
+ exports, and "nhs fake" generates fake ODS exports, dm+d releases,
+ prescribing rows and NHS numbers for testing.
+
