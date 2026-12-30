@@ -1,16 +1,16 @@
 Package: nhs
 Architecture: amd64
-Version: 0.2.6-1
+Version: 0.3.0-1
 Priority: optional
 Section: utils
 Maintainer: Joel Parker Henderson <joel@joelparkerhenderson.com>
-Installed-Size: 2160
-Filename: pool/main/nhs_0.2.6-1_amd64.deb
-Size: 748012
-MD5sum: 278fea189c97e4738febe9a385fd2d98
-SHA1: 52bd010a3058828c66217dc9926c46b0559e18c0
-SHA256: 6e124429c100c2e2982d8aab604bbf44427f15050fadcdec15a7c07c8a337da2
-SHA512: 4b5d510cffa749095e838c03b2916eb6d92aff8b3ab0457aee51208dbc7a6dfb340b1f810c276df15973c7ce524f456a19ab786c40d7e730a26ae1296dce1c9c
+Installed-Size: 2200
+Filename: pool/main/nhs_0.3.0-1_amd64.deb
+Size: 758400
+MD5sum: fdc732db2996c7e46b9a28a9a69f8f20
+SHA1: 6cde8abe872a882660fd35c84d6be042b840ecfc
+SHA256: 74a487f1880569c8ce6569507469b81d456042e9905fa6f7565fa3426bcf9d07
+SHA512: 74d854807f1f4e742d9c57197216d47bb91a5a7b8034d84b0135b1709577109be6daaad325a3c1188ae757851c7110e0cf86ef9532c0bf87d4f6e12eb98cb0ae
 Homepage: https://nhs-rust.github.io/
 Description: command-line interface for NHS England data
  The nhs command. "nhs ods" looks up NHS organisation codes in ODS CSV
